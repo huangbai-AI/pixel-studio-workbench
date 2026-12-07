@@ -1,0 +1,144 @@
+{
+  "writer": {
+    "size": [
+      768,
+      768
+    ],
+    "frames": 4,
+    "durationsMs": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "sha256": "3860846a94c257da6c62a98c812dba1d438d77f0afb53a67b1b62a0092e7f3c8",
+    "phaseOffsetMs": 0,
+    "playbackFile": "writer-actions-staggered.gif",
+    "encodedFrameOrder": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "encodedDurationsMs": [
+      500,
+      500,
+      500,
+      500
+    ]
+  },
+  "editor": {
+    "size": [
+      768,
+      768
+    ],
+    "frames": 2,
+    "durationsMs": [
+      500,
+      500
+    ],
+    "sha256": "3e274b66fe64f3c684fa6e05f1bfe5fbdfdb6d5c3cdb4bfb64bf6082b8456196",
+    "phaseOffsetMs": 100,
+    "playbackFile": "editor-actions-staggered.gif",
+    "encodedFrameOrder": [
+      0,
+      1,
+      0
+    ],
+    "encodedDurationsMs": [
+      400,
+      500,
+      100
+    ]
+  },
+  "designer": {
+    "size": [
+      768,
+      768
+    ],
+    "frames": 4,
+    "durationsMs": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "sha256": "8b74e163d5c9d8cc633c2ab95644c93525c38935ea17402adfb7b57e38fc19ea",
+    "phaseOffsetMs": 700,
+    "playbackFile": "designer-actions-staggered.gif",
+    "encodedFrameOrder": [
+      1,
+      2,
+      3,
+      0,
+      1
+    ],
+    "encodedDurationsMs": [
+      300,
+      500,
+      500,
+      500,
+      200
+    ]
+  },
+  "operator": {
+    "size": [
+      768,
+      768
+    ],
+    "frames": 4,
+    "durationsMs": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "sha256": "14c33b1dd0181836f9309a2e2fc45312f8a9df610dcb59a52ad086aa7544198f",
+    "phaseOffsetMs": 1300,
+    "playbackFile": "operator-actions-staggered.gif",
+    "encodedFrameOrder": [
+      2,
+      3,
+      0,
+      1,
+      2
+    ],
+    "encodedDurationsMs": [
+      200,
+      500,
+      500,
+      500,
+      300
+    ]
+  },
+  "programmer": {
+    "size": [
+      768,
+      768
+    ],
+    "frames": 4,
+    "durationsMs": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "sha256": "e2a32182ec0efbd17ceba57ed2bb178ffbd35311d5ef1d709f7c4db2e9804f91",
+    "phaseOffsetMs": 1900,
+    "playbackFile": "programmer-actions-staggered.gif",
+    "encodedFrameOrder": [
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "encodedDurationsMs": [
+      100,
+      500,
+      500,
+      500,
+      400
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+Built-in image_gen · 2026-12-04
+
+Create ONE standalone empty cork bulletin board background asset for a warm, illustrated creative-office web app. Front-on orthographic view, landscape-near-square proportion 1040:850 (about 1.224:1), ideally 1664x1360 PNG. Full solid golden oak wooden frame visible on all FOUR sides, all corners complete, rounded outer corners. Board nearly fills image, narrow TRANSPARENT outer margin, alpha transparent only outside the frame. Interior is opaque cork.
+
+The interior must unmistakably be pinboard CORK: warm honey tan, fine irregular compressed cork granules, organic small pores and tiny shallow pinholes, matte tactile fibrous surface. Low-contrast natural mottling; no diagonal stripe pattern, no fabric, leather, paper or canvas texture. Large completely empty usable center, at least 86 percent of total width and 84 percent of total height.
+
+Wooden frame approximately 4 percent of image width per side, satin golden oak, subtle natural directional grain, crafted 45-degree miter joins, softly rounded outer bevel, darker recessed inner lip holding the cork, gentle dimensional thickness. Warm light from upper left, bright top and left edges, soft bottom-right shadow. Cozy refined hand-rendered material illustration matching a charming warm wood furnished game-like office, tactile and slightly stylized without becoming photorealistic or heavily pixelated. Natural, restrained, inviting.
+
+Only the empty framed cork board as a reusable UI background asset. Absolutely NO text, heading, buttons, close icon, numbers, papers, sticky notes, thumbtacks, nails, metallic corners, photos, room, wall, characters, plants or other objects. No cast shadow onto a surrounding wall, no photographed setting. No visible checkerboard or fake transparency. It should look like a well crafted wooden-framed cork noticeboard ready for a web interface to place its own pinned notes on top.

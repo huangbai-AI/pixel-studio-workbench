@@ -1,0 +1,7 @@
+interface:
+  display_name: "黄白写稿"
+  short_description: "从选题中台找灵感与真实视频参考，按黄白风格写选题、大纲、脚本和分镜"
+  default_prompt: "使用 $huangbai-script 根据当前任务选择选题、写稿或分镜流程；需要灵感时先从选题中台找真实参考。"
+
+policy:
+  allow_implicit_invocation: true

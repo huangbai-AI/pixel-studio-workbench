@@ -1,0 +1,13 @@
+.home-actor { position:absolute; pointer-events:none; transform:none!important; filter:none; }
+.home-actor-frame { position:absolute; inset:0; width:100%;height:100%;object-fit:contain; image-rendering:pixelated; pointer-events:none; }
+.home-actor-frame[hidden] { display:none!important; }
+.home-actor.is-active .home-actor-frame:not([hidden]) { filter:drop-shadow(0 0 2px #fff2bd) drop-shadow(0 0 6px #ffd05f); }
+.home-actors-furniture {pointer-events:none; height:auto;}
+
+/* Aligned four-frame sheets: idle, blink, work, work/blink. */
+.refined-actor{aspect-ratio:1!important;height:auto!important;transform-origin:50% 94%;animation:refined-breathe 4.6s ease-in-out infinite;animation-delay:var(--breath-delay);}
+.refined-actor-art{position:absolute;inset:0;background-size:200% 200%;background-repeat:no-repeat;image-rendering:auto;pointer-events:none;}
+.refined-actor.is-active .refined-actor-art{filter:drop-shadow(0 0 2px #fff2bd) drop-shadow(0 0 5px #ffd05f80)}
+.refined-writer-desk{pointer-events:none;}
+@keyframes refined-breathe{0%,100%{scale:1 1}50%{scale:1 1.006}}
+@media(prefers-reduced-motion:reduce){.refined-actor{animation:none}}

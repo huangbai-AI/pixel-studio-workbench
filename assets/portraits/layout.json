@@ -1,0 +1,48 @@
+{
+  "layout": "desktop only; existing top-right banner whitespace; no reserved column or changed content width",
+  "size": [
+    140,
+    210
+  ],
+  "sheetSize": [
+    1024,
+    1536
+  ],
+  "grid": [
+    2,
+    2
+  ],
+  "frames": [
+    "idle",
+    "blink",
+    "gesture1",
+    "gesture2"
+  ],
+  "crossfadeMs": 320,
+  "blinkTransitionMs": 65,
+  "blinkHoldMs": 160,
+  "breathingPeriodSeconds": 3.8,
+  "reducedMotion": true,
+  "roles": {
+    "copy": [
+      "思考",
+      "挥手"
+    ],
+    "cut": [
+      "调整耳机",
+      "点赞"
+    ],
+    "design": [
+      "画笔思考",
+      "挥手"
+    ],
+    "ops": [
+      "展示便签",
+      "挥手"
+    ],
+    "dev": [
+      "扶眼镜",
+      "点赞"
+    ]
+  }
+}

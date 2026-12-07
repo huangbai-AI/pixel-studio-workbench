@@ -1,0 +1,171 @@
+{
+  "size": [
+    1100,
+    550
+  ],
+  "atlasSize": [
+    1774,
+    887
+  ],
+  "seated": {
+    "cut": {
+      "crop": [
+        725,
+        15,
+        285,
+        435
+      ],
+      "box": [
+        474,
+        111,
+        119.7,
+        182.7
+      ]
+    },
+    "design": {
+      "crop": [
+        1245,
+        15,
+        275,
+        435
+      ],
+      "box": [
+        819,
+        114,
+        115.5,
+        182.7
+      ]
+    },
+    "ops": {
+      "crop": [
+        465,
+        450,
+        295,
+        430
+      ],
+      "box": [
+        272,
+        360,
+        123.9,
+        180.6
+      ]
+    },
+    "dev": {
+      "crop": [
+        1000,
+        448,
+        300,
+        432
+      ],
+      "box": [
+        692,
+        358,
+        126,
+        181.44
+      ]
+    }
+  },
+  "desks": {
+    "cut": {
+      "crop": [
+        555,
+        45,
+        625,
+        430
+      ],
+      "box": [
+        405,
+        74,
+        287.5,
+        197.8
+      ]
+    },
+    "design": {
+      "crop": [
+        1195,
+        75,
+        555,
+        400
+      ],
+      "box": [
+        776,
+        91,
+        249.75,
+        180
+      ]
+    },
+    "ops": {
+      "crop": [
+        135,
+        480,
+        680,
+        395
+      ],
+      "box": [
+        170,
+        333,
+        302.6,
+        175.775
+      ]
+    },
+    "dev": {
+      "crop": [
+        900,
+        475,
+        710,
+        400
+      ],
+      "box": [
+        620,
+        330,
+        315.95,
+        178
+      ]
+    }
+  },
+  "workstations": {
+    "copy": {
+      "asset": "writer-workstation.png",
+      "box": [
+        20,
+        65,
+        370,
+        246.66666666666666
+      ]
+    }
+  },
+  "cat": {
+    "asset": "office-cat-walk.png",
+    "frames": 4,
+    "frameDurationMs": 150,
+    "leftPercent": [
+      30,
+      68
+    ],
+    "topPercent": 50.5,
+    "widthPercent": 5.5,
+    "walkSeconds": 12,
+    "pauseSeconds": 3,
+    "actionsAsset": "office-cat-actions.png",
+    "actions": [
+      "walk",
+      "sit-blink",
+      "groom",
+      "stretch",
+      "sleep"
+    ]
+  },
+  "ambientLife": {
+    "characters": [
+      "copy",
+      "cut",
+      "design",
+      "ops",
+      "dev"
+    ],
+    "blink": "staggered 160ms eyelid overlays",
+    "breath": "local displacement up to 1.4 CSS px",
+    "reducedMotion": true,
+    "visualAcceptance": "desktop verified: eyelids, cat poses, reduced motion and writer entry; desktop-only scope"
+  }
+}

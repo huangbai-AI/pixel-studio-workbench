@@ -1,0 +1,13 @@
+runtime/data/
+runtime/bridge.json
+runtime/*.log
+.tools/
+__pycache__/
+*.pyc
+.DS_Store
+preview.html
+qa/
+assets/editor/review-opening-a-final.mp4
+tests/**/*.png
+tests/**/*.jpg
+tests/**/*.webp

@@ -1,0 +1,10 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-12-04",
+  "width": 1388,
+  "height": 1133,
+  "mode": "RGBA",
+  "asset": "topic-board-cork-frame.png",
+  "sha256": "eeff282f1aa675e29523a8e90092a0722454b8960c104ab637b4c22df27c2016",
+  "prompt": "软木板生成提示词.txt"
+}

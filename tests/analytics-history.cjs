@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const context={window:{}};vm.createContext(context);vm.runInContext(fs.readFileSync('source/analytics-history.js','utf8'),context);const points=a=>JSON.parse(JSON.stringify(context.window.StudioAnalyticsHistory.points(a)));
+const row=(time,views,extra={})=>({platform:'douyin',accountId:'test',period:'2026-12-01 至 2026-12-07',windowDays:7,observedAt:time,metrics:{views:{value:views},likes:{value:0},comments:{value:2},saves:{value:1},shares:{value:3}},...extra});
+const a=row('2026-12-07T10:00:00Z',0),b=row('2026-12-07T11:00:00Z',100);
+let r=points({latest:b,history:[b,a]});assert.equal(r.length,2);assert.equal(r[0].reads,0);assert.equal(r[1].interactions,6);
+assert.equal(points({latest:b,history:[row('2026-12-06T11:00:00Z',900,{period:'old'}),row('2026-12-07T09:00:00Z',700,{accountId:'other'})]}).length,1);
+const missing=row('2026-12-07T12:00:00Z',null);delete missing.metrics.saves;r=points({latest:missing,history:[]});assert.equal(r[0].reads,null);assert.equal(r[0].interactions,null);
+assert.equal(points({latest:row(1796634000,8),history:[]})[0].time,1796634000000);
+assert.deepEqual(points(null),[]);assert.deepEqual(points({latest:row('bad',5)}),[]);
+assert.equal(points({latest:b,history:[a]}).length,2);assert.equal(points({latest:b,history:[a]}).length,2);
+console.log('PASS actual records, zero/missing values, period/account boundaries, deduplication, timestamps and no synthetic points');

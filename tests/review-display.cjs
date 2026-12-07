@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const src=fs.readFileSync(__dirname+'/../source/analytics-ui.js','utf8');
+const draft={request:'关注互动',result:'真实复盘结论',analyticsPreviousResult:'真实复盘结论',analyticsSnapshot:{platform:'douyin',accountId:'1',observedAt:'old'}};
+const ctx=vm.createContext({currentDraft:()=>draft,E:String,fmt:String,pie:()=>'',chart:()=>'',makeBrief:()=>({}),draft});
+vm.runInContext(src.slice(src.indexOf('const REVIEW_REQUEST='),src.indexOf('const base=renderSkillPanel;'))+src.slice(src.indexOf('function review('),src.indexOf('let motionPaused=')),ctx);
+const account={platform:'douyin',accountId:'1',observedAt:'new',metrics:{},name:'账号',period:'本周'};
+assert.match(ctx.review(account,''),/accountReviewText/,'Identical completed text and refreshed data must remain visible');
+assert.doesNotMatch(ctx.review({...account,accountId:'2'},''),/id="accountReviewText"/,'Do not show another account result');
+const brief=ctx.makeBrief({},'ops:数据分析',draft);assert.doesNotMatch(brief.request,/关注互动/);assert.equal(draft.request,'关注互动');
+console.log('Review result visibility and request preservation passed');

@@ -1,0 +1,1 @@
+Reused from https://cccircccle715.github.io/video-collect-team/assets/ on 2026-11-23, version query 20261021-types. Auth and RPC names preserved. Public config only; no database schema changes.

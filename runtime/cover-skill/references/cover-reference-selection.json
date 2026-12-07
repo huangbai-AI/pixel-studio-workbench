@@ -1,0 +1,274 @@
+{
+  "basis": "以2026-11-19用户手动删选后文件夹中实际保留的下载封面为准；撤销上一轮助手8/5/32分级。",
+  "counts": {
+    "original_download": 45,
+    "current_reference_pool": 31,
+    "user_removed": 14
+  },
+  "user_removed_ids": [
+    "006",
+    "011",
+    "019",
+    "021",
+    "022",
+    "023",
+    "027",
+    "029",
+    "030",
+    "031",
+    "034",
+    "035",
+    "037",
+    "039"
+  ],
+  "covers": [
+    {
+      "id": "001",
+      "file": "酷兔AIGC_001_配色skill🎨从色彩原理到设计应用❗.webp",
+      "sha256": "bf0d85a033e8f4c5abba2e912b44361d45151090ec1637ff091a1b5acb5d25c6",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "巨型画笔与色轮：工具尺度与空间变化。",
+      "asset": "../assets/creative-references/kutu-001.webp"
+    },
+    {
+      "id": "002",
+      "file": "酷兔AIGC_002_宝妈都在做的爆款AI短剧🔥 漫剧搞💰.webp",
+      "sha256": "a295f8d20647e28945e760122cb0faaf09cc6baf59852f5f4675d438f29d5b1f",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "飞行动作、古装与现代拍摄器材的混搭。",
+      "asset": "../assets/creative-references/kutu-002.webp"
+    },
+    {
+      "id": "003",
+      "file": "酷兔AIGC_003_12块🎮用AI做20分钟互动影游《铡美案》.webp",
+      "sha256": "9200db729a89ba6a3ae669a799d79e87ace65a756b2802a17771789742c0a747",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "剧情冲突与人物反应：情绪和故事关系。",
+      "asset": "../assets/creative-references/kutu-003.webp"
+    },
+    {
+      "id": "004",
+      "file": "酷兔AIGC_004_AI短剧省💰秘籍｜送外卖的闺蜜是豪门！.webp",
+      "sha256": "e6f8a8979b6392bdfb401387406c7d8613dd20e0e5af632c77202d5881108dca",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "日常角色与豪门身份的反差。",
+      "asset": "../assets/creative-references/kutu-004.webp"
+    },
+    {
+      "id": "005",
+      "file": "酷兔AIGC_005_性转版灰公子AI短剧！小白轻松上手.webp",
+      "sha256": "7fe5966dcd31bce67758d80dc74fd56e8680420a500771b769d5afc8652ef408",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "童话角色、性别转换与剧情关系。",
+      "asset": "../assets/creative-references/kutu-005.webp"
+    },
+    {
+      "id": "007",
+      "file": "酷兔AIGC_007_0积分🔥30天无限生成AI短剧？！.webp",
+      "sha256": "4fc14197e0124467e1f957ae94b3dd5452a0970d826e9af6423d82caa70e4305",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "人物置身奇幻能力场景，动作与环境共同表达能力。",
+      "asset": "../assets/creative-references/kutu-007.webp"
+    },
+    {
+      "id": "008",
+      "file": "酷兔AIGC_008_排版Skill拆解构图原理🍎丑海报3步变高级.webp",
+      "sha256": "337c130eec6ad234e850989d3f1322dfe38449a179014158d2a074837199a987",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "巨型鼠标压住人物，手与标题进入同一个透视空间。",
+      "asset": "../assets/creative-references/kutu-008.webp"
+    },
+    {
+      "id": "009",
+      "file": "酷兔AIGC_009_2分钟复刻爆火🔥AI说唱《过来人》女子版.webp",
+      "sha256": "ead71f358724df4a51bb7cd187bbc9b4303091de0366e73d629af95f517d59ac",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "同一人物的多种身份与阵列构图。",
+      "asset": "../assets/creative-references/kutu-009.webp"
+    },
+    {
+      "id": "010",
+      "file": "酷兔AIGC_010_用AI把拍好的视频变成🎬多角度短片！.webp",
+      "sha256": "28c0e025b13566eed6ab1560ab8840dfcf6dd88e548a9ad5d4e311d29468b182",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "拍摄现场与前景设备：机位参与画面。",
+      "asset": "../assets/creative-references/kutu-010.webp"
+    },
+    {
+      "id": "012",
+      "file": "酷兔AIGC_012_用AI👽拉片+深度视频实现小时候的幻想.webp",
+      "sha256": "969ac379245edef83e86bf7ed2a6bbb77ac0e8dc8226defb545557f2f3bbf942",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "倒置人物与摩托车，行星弧线和失重方向。",
+      "asset": "../assets/creative-references/kutu-012.webp"
+    },
+    {
+      "id": "013",
+      "file": "酷兔AIGC_013_多亏了Arti，别人通宵电商设计改图我睡觉！.webp",
+      "sha256": "add78c2256785e0218a5f9137eccd38a9dbd3a8a2d59104f047260c346f61f8e",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "多臂动作让任务数量与工作压力可见。",
+      "asset": "../assets/creative-references/kutu-013.webp"
+    },
+    {
+      "id": "014",
+      "file": "酷兔AIGC_014_AI短剧比例、运镜失控？用3D白模预演🔥.webp",
+      "sha256": "c0c9086906e24c3d2a8131925400a3be95565d9c575699da14952bf2ec215506",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "人物、猫和巨型怪物之间的尺度差与危机。",
+      "asset": "../assets/creative-references/kutu-014.webp"
+    },
+    {
+      "id": "015",
+      "file": "酷兔AIGC_015_设计师AI生图自救👨‍🎨告别无效加班！.webp",
+      "sha256": "b5f81754047f72333d18655040206e7b4e5590c49f0897fe5757a0d2d5b1d241",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "人物、设备与相册形成现实和作品的连接。",
+      "asset": "../assets/creative-references/kutu-015.webp"
+    },
+    {
+      "id": "016",
+      "file": "酷兔AIGC_016_AI+3D白模+预演调度角色运镜拍电影🎬！.webp",
+      "sha256": "655b0d689f8641e819e9c1d016bbd23519216c3acb6092585cb5ec066cf947a1",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "同一主体从真实皮毛转为低多边形材质。",
+      "asset": "../assets/creative-references/kutu-016.webp"
+    },
+    {
+      "id": "017",
+      "file": "酷兔AIGC_017_0基础必码海报配色Skill🎨设计实用干货！.webp",
+      "sha256": "13f98ed80cd0b14c5b678240cd8b4b78deaea305f0064be977c7ca602be77478",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "伸向镜头的巨型画笔与可信握持。",
+      "asset": "../assets/creative-references/kutu-017.webp"
+    },
+    {
+      "id": "018",
+      "file": "酷兔AIGC_018_3D-BOX🔥控制超多人走位和超复杂运镜🎬.webp",
+      "sha256": "292d5ad0141a7fdc9f3c6ddc6b3932b68130653b8b51e32806e35a674a1f1da9",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "前景巨拳、近处人物和地面小人物的多层尺度差。",
+      "asset": "../assets/creative-references/kutu-018.webp"
+    },
+    {
+      "id": "020",
+      "file": "酷兔AIGC_020_AI视频🔍低成本后编辑480P变4K？.webp",
+      "sha256": "d1e3fc13937186af19e50cce36cd18fead3702d5d877517b71ad432aafcba05d",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "清晰度状态对照与同一主体连续性。",
+      "asset": "../assets/creative-references/kutu-020.webp"
+    },
+    {
+      "id": "024",
+      "file": "酷兔AIGC_024_用AI把名画🎨变成电影🎬附完整制作教程.webp",
+      "sha256": "a60123b3bd93063f42270ceeed4b892677743968a15435949316006896d392f1",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "人物与名画之间的跨媒介关系。",
+      "asset": "../assets/creative-references/kutu-024.webp"
+    },
+    {
+      "id": "025",
+      "file": "酷兔AIGC_025_AI一键迁移角色动作分镜！深度参考🐙.webp",
+      "sha256": "f4e952e803992223728223be878f1d916284ba6e103f9d1600f08df626be9147",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "伸向镜头的手、后缩身体与倾斜环境形成动作纵深。",
+      "asset": "../assets/creative-references/kutu-025.webp"
+    },
+    {
+      "id": "026",
+      "file": "酷兔AIGC_026_AI动作和运镜复刻穿帮🕷️试试深度动捕！.webp",
+      "sha256": "f9a2239d0f8c7bd20dcc939c2767c31d86dc8faa12bdb1a88f67263941a57eac",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "倒置动作与真人、动作模型的对应关系。",
+      "asset": "../assets/creative-references/kutu-026.webp"
+    },
+    {
+      "id": "028",
+      "file": "酷兔AIGC_028_存量短剧直接Seko一键转绘出海🔥搞💰.webp",
+      "sha256": "661c5f3bc107579701f50079922c127628501d2d0b550d5088d54f0eeef13cdb",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "角色群像与人物置身故事中的关系。",
+      "asset": "../assets/creative-references/kutu-028.webp"
+    },
+    {
+      "id": "032",
+      "file": "酷兔AIGC_032_不是美工不会ps 也能用1张图做全套电商素材.webp",
+      "sha256": "ebed98b5ccbc92ca11a8b559d370c18c3c942e2ca64f4120f40bb42e2662ce93",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "人物与电商成果共同呈现能力和结果。",
+      "asset": "../assets/creative-references/kutu-032.webp"
+    },
+    {
+      "id": "033",
+      "file": "酷兔AIGC_033_给AI角色导戏，我做了一个专用Skill🎬.webp",
+      "sha256": "672d4fb3de7e9cc516e592caccc92bfd261eef9bf7519c4e5b406c71adef5545",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "人物面部细节、表情与情绪焦点。",
+      "asset": "../assets/creative-references/kutu-033.webp"
+    },
+    {
+      "id": "036",
+      "file": "酷兔AIGC_036_AI演技像 蜡像 ？3招让角色瞬间变活.webp",
+      "sha256": "34d5a5ba3c3701a08943396a8beb48a5e6bed066b8d96ad287d450ef0419e650",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "同一角色的情绪状态与表演对照。",
+      "asset": "../assets/creative-references/kutu-036.webp"
+    },
+    {
+      "id": "038",
+      "file": "酷兔AIGC_038_用AI做后室十万人挑战vlog！附教程.webp",
+      "sha256": "ce8430c029bd493f4c6bf94067e42c622f87a4ea27ebcb47e81bd99b45ce3fb6",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "自拍视角、异常环境和拥挤群体的事件感。",
+      "asset": "../assets/creative-references/kutu-038.webp"
+    },
+    {
+      "id": "040",
+      "file": "酷兔AIGC_040_🎬用SD2.5制作 穿书MBTI 16男团短剧！.webp",
+      "sha256": "14e2df0b5787ead3fb25b6dc14e742eeca1c5c5a21a08b14294ee4cb317930a6",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "多角色群像、身份区分与画面层次。",
+      "asset": "../assets/creative-references/kutu-040.webp"
+    },
+    {
+      "id": "041",
+      "file": "酷兔AIGC_041_AI演技大PK！2.0和2.5同台飙戏🔥.webp",
+      "sha256": "c7b5adf7751c023976958e4a7fbdf856ba99993bf824b7f7a1b05819af5c6ffc",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "大面部情绪细节与不同表演状态的对应。",
+      "asset": "../assets/creative-references/kutu-041.webp"
+    },
+    {
+      "id": "042",
+      "file": "酷兔AIGC_042_千问实测Wan3.0｜驯服AI做可控短剧！.webp",
+      "sha256": "c08dc88370df38246ecd2240f85d9926b2f9a1d87f711a7a781664be3843625d",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "古装人物、现代自拍动作与动物角色的混搭。",
+      "asset": "../assets/creative-references/kutu-042.webp"
+    },
+    {
+      "id": "043",
+      "file": "酷兔AIGC_043_1分钟get同款🔥ins风创意开场！.webp",
+      "sha256": "21f339e560c42d309ff6aaa587acd14c2c4392dca4fe0d6d0f2ec3a82b3ffc47",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "真实人物与微缩场景之间的比例差。",
+      "asset": "../assets/creative-references/kutu-043.webp"
+    },
+    {
+      "id": "044",
+      "file": "酷兔AIGC_044_1个Skill搞定主图+详情页+视频｜附教程🔥.webp",
+      "sha256": "c6e7fdcf9bb2faebcc1a51088f2492988a1d1cfd5dc2e2adabbbf40987db0054",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "同一产品在不同物料中的延展关系。",
+      "asset": "../assets/creative-references/kutu-044.webp"
+    },
+    {
+      "id": "045",
+      "file": "酷兔AIGC_045_第一视角记录《致00后》再见了，小时候...webp",
+      "sha256": "0f9f4b6a0ca7116720a4ebd9057c96eaa07e8f3f053df2029bade3441663db43",
+      "status": "用户手动筛选后保留的参考池",
+      "method": "前景手持麦克风赋予观众身份，连入家庭记忆场景。",
+      "asset": "../assets/creative-references/kutu-045.webp"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "asset": "demo-cover-1.png",
+    "display_ratio": "3:4",
+    "original_pixels": [
+      1086,
+      1448
+    ],
+    "generated_source": "/Users/a1-6/.codex/generated_images/01a23afb-7071-7da1-9c04-9b1ede149dcc/exec-0c60d8f5-efec-4891-9b02-ddcb3d61124b.png"
+  },
+  {
+    "asset": "demo-cover-2.png",
+    "display_ratio": "4:3",
+    "original_pixels": [
+      1448,
+      1086
+    ],
+    "generated_source": "/Users/a1-6/.codex/generated_images/01a23afb-7071-7da1-9c04-9b1ede149dcc/exec-78fcc642-5daf-49f9-abae-0d430cf0d9f8.png"
+  },
+  {
+    "asset": "demo-cover-3.png",
+    "display_ratio": "16:9",
+    "original_pixels": [
+      1672,
+      941
+    ],
+    "generated_source": "/Users/a1-6/.codex/generated_images/01a23afb-7071-7da1-9c04-9b1ede149dcc/exec-7d767ee7-e829-41ce-afdf-69ac20b54bd4.png"
+  }
+]

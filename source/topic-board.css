@@ -1,0 +1,61 @@
+@font-face{font-family:"Studio Handwriting";src:url("__HAND_FONT__") format("woff2");font-display:swap;font-style:normal;font-weight:400}
+/* Background board measured in original 1774×887 image: x278 y45 w225 h154. */
+#topicBoardEntry{position:absolute;left:15.67%;top:5.07%;width:12.68%;height:17.36%;z-index:140;border:2px solid transparent;background:transparent;border-radius:3px;cursor:pointer;box-shadow:none;padding:0;transition:none}
+#topicBoardEntry:hover{box-shadow:none;filter:none}
+#topicBoardEntry:focus-visible{outline:none;box-shadow:none}
+#topicBoardEntry span{position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);white-space:nowrap;background:#fff2d7;border:1px solid #805c36;border-radius:4px;padding:3px 9px;color:#5d4029;font-size:12px;opacity:0;transition:opacity .15s;pointer-events:none}
+#topicBoardEntry:hover span,#topicBoardEntry:focus-visible span{opacity:1}
+/* The independent cork-and-oak asset sits behind the existing interactive notes. */
+#sourcePicker.topic-board-picker{box-sizing:border-box;overflow:hidden;max-height:94dvh;height:min(850px,94dvh);padding:clamp(32px,4.3vh,46px) clamp(40px,3.8vw,56px);border:0;border-radius:22px;background:var(--topic-board-background,none) center/100% 100% no-repeat;color:#493c2b;box-shadow:none;filter:drop-shadow(0 18px 22px #30201255)}
+#sourcePicker.topic-board-picker[open]{display:flex;flex-direction:column}
+#sourcePicker.topic-board-picker[open]::backdrop{animation:studio-backdrop-enter 580ms ease-out both}
+#sourcePicker.topic-board-picker[open][data-closing=true]::backdrop{animation:studio-backdrop-exit 640ms ease-in both}
+#sourcePicker.topic-board-picker[data-closing=true]{pointer-events:none}
+.topic-board-picker .picker-top{flex:none;justify-content:flex-end;align-items:center;gap:18px;padding:28px 20px 8px;background:transparent;border-radius:0;border-bottom:0}
+.topic-board-picker .picker-top h2{margin:0;font-size:24px;letter-spacing:2px;color:#503c27;text-shadow:0 1px 0 #efd5a6}
+.topic-board-picker #pickerBody{overflow:auto;overscroll-behavior:contain;min-height:0;padding:16px 20px 24px;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#957047 transparent}
+/* Keep native controls mounted for library event binding; omit the entire toolbar from layout and accessibility tree. */
+.topic-board-picker .library-account,.topic-board-picker .library-filters,.topic-board-picker .member-switch,.topic-board-picker .library-types,.topic-board-picker #libraryModeControls{display:none!important}
+.topic-board-picker .library-account{border-radius:8px 8px 0 0}.topic-board-picker .library-filters{border-radius:0 0 8px 8px}
+.topic-board-picker .library-message:empty{display:none}.topic-board-picker .library-message{background:#fff1dc;border-radius:6px}
+.topic-board-picker .result-count{color:#443525;margin:16px 0 10px}
+.topic-board-picker .library-cards{gap:22px 20px;padding:10px 5px;align-items:stretch}
+.topic-board-picker .reference-card{position:relative;border-radius:2px 3px 12px 2px;padding:30px 26px 24px;border:2px solid #e0cda5;background:var(--topic-paper,none) center/100% 100%,#fff7df;box-shadow:3px 5px 0 #75512e30,0 9px 14px #573d2820;transform:rotate(-.65deg);transition:transform .18s,box-shadow .18s;overflow-wrap:anywhere}
+.topic-board-picker .reference-card:nth-child(2n){transform:rotate(.6deg);background-color:#edf0d5}
+.topic-board-picker .reference-card:before{content:'';position:absolute;top:-7px;left:48%;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe3a0 0 18%,#ad6340 25% 60%,#76402d 65%);box-shadow:2px 4px 2px #4a382977;pointer-events:none}
+.topic-board-picker .reference-card:hover{transform:translateY(-3px) rotate(0);box-shadow:3px 9px 15px #573d2840}
+.topic-board-picker .reference-card.is-picked{padding:30px 26px 24px;border:2px solid #617850;box-shadow:0 0 0 3px #e7edc5,4px 7px 0 #60452930}
+.topic-board-picker .reference-card.is-picked:before{background:radial-gradient(circle at 35% 30%,#e5f6bf 0 18%,#738c50 25% 60%,#3e562b 65%)}
+.topic-board-picker .reference-top,.topic-board-picker .reference-author,.topic-board-picker .reference-bottom{color:#786445}.topic-board-picker .reference-check strong{font-family:"Studio Handwriting","Kaiti SC",cursive;font-size:28px;font-weight:400;line-height:1.45;color:#4a3d2c}.topic-board-picker .reference-card p{color:#655741}
+.topic-board-picker .picker-bottom{flex:none;position:relative;justify-content:flex-end;margin-top:auto;padding:12px 20px 28px;border:0;border-radius:0;background:transparent;z-index:3}
+.topic-board-picker .picker-bottom>div{gap:14px}
+/* Preserve the selection announcement without putting another strip across the cork. */
+.topic-board-picker #pickedCount{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#sourcePicker.topic-board-picker :is(#clearPicked,#applyPicked,#pickerClose){
+ --wood-top:#f0c98a;--wood-bottom:#d39b52;
+ min-height:44px;padding:10px 20px!important;border:1px solid #96652f!important;border-radius:8px;
+ background:repeating-linear-gradient(2deg,transparent 0 5px,#7d4b1910 6px,transparent 7px 13px),linear-gradient(100deg,#fff2c221,transparent 45%,#8b4b1512),linear-gradient(var(--wood-top),var(--wood-bottom))!important;
+ color:#51371f!important;font-family:inherit;font-size:16px;font-weight:600;line-height:1.4;text-shadow:0 1px 0 #fff0c080;
+ box-shadow:inset 0 1px 0 #ffefbfcc,inset 0 -2px 0 #a66d2b40,0 3px 0 #87582e,0 5px 8px #59351340;
+ cursor:pointer;transition:transform .15s,box-shadow .15s,filter .15s
+}
+#sourcePicker.topic-board-picker #applyPicked{--wood-top:#eeb35e;--wood-bottom:#c88a3e;min-width:166px}
+#sourcePicker.topic-board-picker #pickerClose{min-height:38px;padding:7px 16px!important;font-size:14px}
+#sourcePicker.topic-board-picker :is(#clearPicked,#applyPicked,#pickerClose):hover:not(:disabled){filter:brightness(1.06);transform:translateY(-1px);box-shadow:inset 0 1px 0 #fff1cccc,inset 0 -2px 0 #a66d2b40,0 4px 0 #87582e,0 7px 10px #59351340}
+#sourcePicker.topic-board-picker :is(#clearPicked,#applyPicked,#pickerClose):active:not(:disabled){transform:translateY(2px);box-shadow:inset 0 1px 3px #85521c35,0 1px 0 #87582e,0 2px 4px #59351330}
+#sourcePicker.topic-board-picker :is(#clearPicked,#applyPicked):disabled{--wood-top:#dbb77d;--wood-bottom:#c09a63;opacity:1;color:#735c3f!important;text-shadow:0 1px 0 #f5dca350;cursor:not-allowed;box-shadow:inset 0 1px 0 #f5dca370,inset 0 -1px 0 #a66d2b30,0 2px 0 #8f693e,0 3px 5px #59351325}
+.topic-board-picker button:focus-visible,.topic-board-picker input:focus-visible,.topic-board-picker select:focus-visible{outline:3px solid #476148;outline-offset:2px}
+.topic-board-flight{position:fixed;z-index:2147483646;pointer-events:none;box-sizing:border-box;padding:24px;background:var(--topic-paper,none) center/100% 100%,#fff3d3;box-shadow:3px 7px 12px #5b402a50;border-radius:2px 2px 12px 2px;color:#55482e;font:400 25px/1.5 "Studio Handwriting","Kaiti SC",cursive;overflow:hidden;transform-origin:center;contain:layout paint}
+@media(max-width:650px){#sourcePicker.topic-board-picker{width:96vw;padding:4px;border-width:4px}.topic-board-picker #pickerBody{padding:10px 9px 20px}.topic-board-picker .library-cards{grid-template-columns:minmax(0,1fr);gap:22px}.topic-board-picker .library-filters{flex-wrap:wrap}.topic-board-picker .picker-top{padding:10px}.topic-board-picker .picker-bottom{padding:10px;gap:8px}.topic-board-picker .picker-bottom>div{flex-wrap:wrap}.topic-board-picker .library-account{gap:8px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){#topicBoardEntry,.topic-board-picker .reference-card,#sourcePicker.topic-board-picker :is(#clearPicked,#applyPicked,#pickerClose){transition:none}.topic-board-picker .reference-card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){#sourcePicker.topic-board-picker[open]::backdrop{animation:none!important}}
+.topic-board-picker .reference-card{background-size:112% 110%;background-position:center;border-radius:3px 3px 12px 3px}
+
+.topic-board-picker .reference-card{min-height:144px;display:flex;align-items:center}
+.topic-board-picker .reference-check{align-items:center;gap:15px;margin:0;width:100%;padding-right:12px}
+.topic-board-picker .reference-check input{width:18px;height:18px;margin:0}
+.topic-board-picker .reference-top{position:absolute;right:30px;top:7px}
+.topic-board-picker .reference-source{position:absolute;right:9px;top:8px;font:18px/1 sans-serif;color:#786445;text-decoration:none;opacity:.65}
+.topic-board-picker .reference-source:hover{opacity:1}
+.topic-board-picker .library-pagination[hidden]{display:none}
+.topic-board-picker[data-offline=true] .result-count{display:none}

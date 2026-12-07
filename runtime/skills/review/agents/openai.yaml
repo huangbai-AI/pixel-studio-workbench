@@ -1,0 +1,4 @@
+interface:
+  display_name: "黄白 Video Editor"
+  short_description: "用剪映原生助手、界面或草稿工具做分轨剪辑、字幕、配画和导出复查。"
+  default_prompt: "用 $huangbai-video-editor 在现有剪映工程中完成这轮剪辑，保留独立轨道并复查实际导出。"
